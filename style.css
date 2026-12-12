@@ -1,0 +1,315 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #100e0d;
+    color: #eee4d0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #171311;
+    border-bottom: 1px solid #651d20;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    color: #d52d35;
+    font-size: 22px;
+}
+
+nav a {
+    color: #eee4d0;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e13b42;
+}
+
+/* INÍCIO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+        radial-gradient(circle, #40191a 0%, #100e0d 65%);
+}
+
+.symbol {
+    font-size: 65px;
+    color: #d52d35;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #d52d35;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(55px, 10vw, 100px);
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #d52d35;
+}
+
+.hero h3 {
+    color: #c7b89e;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.description {
+    max-width: 550px;
+    margin: 25px 0;
+    color: #b5aa9b;
+    line-height: 1.8;
+}
+
+.button,
+.github-button {
+    display: inline-block;
+    background: #a9232b;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border: 1px solid #e24a4f;
+    transition: 0.3s;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.button:hover,
+.github-button:hover {
+    background: #e13b42;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #a9232b;
+}
+
+.decor {
+    margin-top: 50px;
+    color: #8c272d;
+}
+
+/* SOBRE MIM */
+
+.about,
+.skills,
+.projects {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Cinzel', serif;
+    color: #d52d35;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+    background: #1b1715;
+    border: 1px solid #642126;
+    border-radius: 12px;
+}
+
+.lamb {
+    font-size: 90px;
+}
+
+.about-card h3 {
+    color: #d52d35;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #c5b9a8;
+    line-height: 2;
+}
+
+/* HABILIDADES */
+
+.skills {
+    background: #171311;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill-card {
+    width: 250px;
+    padding: 35px 20px;
+    background: #211a18;
+    border: 1px solid #72252b;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    border-color: #e13b42;
+    box-shadow: 0 0 20px #571b20;
+}
+
+.skill-card span {
+    font-size: 40px;
+}
+
+.skill-card h3 {
+    color: #d52d35;
+    margin: 15px 0;
+}
+
+.skill-card p {
+    color: #b5aa9b;
+    font-size: 14px;
+}
+
+/* PROJETOS */
+
+.project-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 35px;
+    background: #1b1715;
+    border: 1px solid #72252b;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+.project-card span {
+    font-size: 45px;
+}
+
+.project-card h3 {
+    color: #d52d35;
+    margin: 20px 0;
+}
+
+.project-card p {
+    color: #c5b9a8;
+    line-height: 1.8;
+}
+
+.project-card small {
+    display: block;
+    color: #d52d35;
+    margin-top: 20px;
+}
+
+/* CONTATO */
+
+.contact {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(circle, #40191a, #100e0d);
+}
+
+.contact h2 {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.contact p {
+    color: #c5b9a8;
+    margin-bottom: 30px;
+}
+
+.github-button {
+    font-size: 18px;
+}
+
+.github-button span {
+    margin-right: 10px;
+}
+
+.final-text {
+    margin-top: 50px;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #171311;
+    border-top: 1px solid #642126;
+    color: #8f8275;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .about-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+}
